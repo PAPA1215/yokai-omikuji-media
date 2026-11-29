@@ -1,0 +1,8 @@
+{
+ "style": "night",
+ "bg": "bg/bg_quiz.png",
+ "out": "out/2026-11-30/night.jpg",
+ "label": "妖怪クイズ",
+ "title": "この妖怪は、だれ。",
+ "lines": "夜、眠っている人のそばに現れる。\n朝には、何かの向きが変わっている。"
+}
