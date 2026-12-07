@@ -1,0 +1,8 @@
+{
+ "type": "nitaku",
+ "out": "out/2026-12-08",
+ "date_label": "12月8日（火）",
+ "question": "ひと晩泊まるなら、\nどっちの部屋。",
+ "a": {"file": "akaname", "name": "垢嘗", "line": "夜ふけの風呂場で、\n桶の垢をなめていく。"},
+ "b": {"file": "makuragaeshi", "name": "枕返し", "line": "眠っているあいだに、\n枕を返していく。"}
+}
