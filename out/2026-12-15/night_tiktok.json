@@ -1,0 +1,8 @@
+{
+ "type": "nitaku",
+ "out": "out/2026-12-15",
+ "date_label": "12月15日（火）",
+ "question": "おつかいを\n頼むなら、どっち。",
+ "a": {"file": "amefurikozo", "name": "雨降小僧", "line": "提灯を手に、\n雨の夜道もすいすい。"},
+ "b": {"file": "tofukozo", "name": "豆腐小僧", "line": "豆腐の盆を、\n両手でしっかり運ぶ。"}
+}
