@@ -1,0 +1,8 @@
+{
+ "type": "nitaku",
+ "out": "out/2026-12-29",
+ "date_label": "12月29日（火）",
+ "question": "山で語らうなら、\nどっち。",
+ "a": {"file": "satori", "name": "覚", "kana": "さとり", "line": "口に出す前に、\n心の内を言い当てる。"},
+ "b": {"file": "yamabiko", "name": "山彦", "line": "口にしたことを、\nそのまま返してくる。"}
+}
